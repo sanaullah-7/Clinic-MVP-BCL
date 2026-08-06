@@ -2,11 +2,11 @@
   "name": "tendo",
   "private": true,
   "version": "0.1.0",
-  "description": "Tendo — RMT practice management",
+  "description": "Tendo \u2014 RMT practice management",
   "type": "module",
   "scripts": {
-    "dev": "vite --config frontend/vite.config.js",
-    "build": "vite build --config frontend/vite.config.js",
+    "dev": "node init && vite --config frontend/vite.config.js",
+    "build": "node init && vite build --config frontend/vite.config.js",
     "preview": "vite preview --config frontend/vite.config.js"
   },
   "dependencies": {
